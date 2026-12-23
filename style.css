@@ -30,3 +30,5 @@ img{max-width:100%;height:auto}html,body{overflow-x:hidden}
 .rel{color:var(--sub);margin-top:14px}.rel b{color:var(--gold)}
 img.wide{width:100%;border-radius:12px;border:1px solid var(--line);image-rendering:pixelated;display:block;margin:10px 0}
 .price{color:var(--sub);font-size:14px;margin-top:2px}.price b{color:var(--text)}
+
+.shots.four{grid-template-columns:repeat(4,minmax(0,1fr))}
